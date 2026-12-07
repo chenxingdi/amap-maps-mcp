@@ -1,0 +1,16 @@
+{
+  "name": "amap-maps-mcp",
+  "version": "0.3.0",
+  "description": "高德地图 MCP：高德官方 12 个工具 + Proma 地图卡片（show_map），单文件免编译运行",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "bun build index.ts --outfile index.js --target=node --platform=node",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.0.0"
+  }
+}
